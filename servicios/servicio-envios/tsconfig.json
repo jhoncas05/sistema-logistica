@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "types": ["jest", "node"],
+    "target": "ES2020",
+    "module": "commonjs",
+    "outDir": "./dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  "include": ["src/**/*", "pruebas/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
