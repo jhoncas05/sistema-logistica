@@ -3,15 +3,16 @@ const path              = require('path');
 
 module.exports = {
   entry: './src/index.tsx',
-  mode:  'development',
+  mode:  'production',
   devServer: {
     port:               3000,
     historyApiFallback: true,
   },
-  output: {
-    path:       path.resolve(__dirname, 'dist'),
-    publicPath: '/',
-  },
+output: {
+  path: path.resolve(__dirname, 'dist'),
+  publicPath: '/',
+  filename: 'bundle.js',
+},
   resolve: {
     extensions: ['.tsx', '.ts', '.js'],
   },
